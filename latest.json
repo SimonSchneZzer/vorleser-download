@@ -1,44 +1,40 @@
 {
-  "version": "3.3.2",
+  "version": "3.3.5",
   "published": "2026-11-29",
-  "notes": "Your own voice now installs on Windows again.\n\n- **Own voice on Windows:** setting up your own voice stopped with \"The voice model could not be loaded\" on every\n  attempt. It now installs and reads as expected – files that were already downloaded are reused.",
+  "notes": "Reading selected text works in more apps – and macOS now keeps the permission after updates.\n\n- **Selected text:** Vorleser now also finds the selection in apps like the ChatGPT app, and with shortcuts that use ⇧.\n  Before, it sometimes said \"No selected text found\" and offered the clipboard instead.\n- **Shortcut always works:** the shortcut now reaches Vorleser in every app, also on newer macOS versions where it\n  sometimes did nothing at all.\n- **Copy, then shortcut:** copied something in the last 30 seconds and nothing is selected? The shortcut reads it\n  right away – this also works withou",
   "page": "https://simon.schnetzer.at/vorleser/",
   "assets": {
     "Vorleser-mac.dmg": {
-      "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.2/Vorleser-mac.dmg",
-      "size": 281035294,
-      "sha256": "37a5637b5adaeba08374d479eff2401375037a1d345b6e482ff899654487e952",
+      "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.5/Vorleser-mac.dmg",
+      "size": 281113616,
+      "sha256": "404538b483f8726cc1149af492343a3531cdf556473177362057e4b681ac9f08",
       "patch": {
-        "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.2/Vorleser-mac-patch.zip",
-        "size": 30339348,
-        "sha256": "8abd14591b9ca2e4f813b3380e2e41cd35200e51d192cc5544a9930561f5d4f9",
+        "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.5/Vorleser-mac-patch.zip",
+        "size": 112555816,
+        "sha256": "0d71552249d17d1a256c5e89abe031f54d80cb1bab9caae82911ef2763824244",
         "from": [
-          "3.1.0",
           "3.2.0",
           "3.2.1",
           "3.3.0",
-          "3.3.1"
+          "3.3.1",
+          "3.3.2"
         ]
       }
     },
     "Vorleser-windows-setup.exe": {
-      "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.2/Vorleser-windows-setup.exe",
-      "size": 269885280,
-      "sha256": "a52db613e5569e1fa251ef31ed7e28b4908948ecdbffb2e72e627d9b5e4de78f",
+      "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.5/Vorleser-windows-setup.exe",
+      "size": 269902462,
+      "sha256": "2f8e080b841674e839edfc876bf0996cf2e61648e7138c7901d9ac6a4733b566",
       "patch": {
-        "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.2/Vorleser-windows-patch.zip",
-        "size": 31077223,
-        "sha256": "873ce3a6c76488a662f6ea1ec49054a73ce06bedd9c7e309df554c0e7359c79b",
+        "url": "https://github.com/SimonSchneZzer/vorleser-download/releases/download/v3.3.5/Vorleser-windows-patch.zip",
+        "size": 15630791,
+        "sha256": "a39fe824be9bdae5a19db2abf7e79523d14c38e0fae2b9894c6af37d977ba5ec",
         "from": [
-          "3.1.0",
-          "3.2.0",
-          "3.2.1",
-          "3.3.0",
-          "3.3.1"
+          "3.3.2"
         ]
       }
     }
   },
-  "signed": "eyJhc3NldHMiOnsiVm9ybGVzZXItbWFjLmRtZyI6eyJwYXRjaCI6eyJmcm9tIjpbIjMuMS4wIiwiMy4yLjAiLCIzLjIuMSIsIjMuMy4wIiwiMy4zLjEiXSwic2hhMjU2IjoiOGFiZDE0NTkxYjljYTJlNGY4MTNiMzM4MGUyZTQxY2QzNTIwMGU1MWQxOTJjYzU1NDRhOTkzMDU2MWY1ZDRmOSIsInNpemUiOjMwMzM5MzQ4LCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2ltb25TY2huZVp6ZXIvdm9ybGVzZXItZG93bmxvYWQvcmVsZWFzZXMvZG93bmxvYWQvdjMuMy4yL1Zvcmxlc2VyLW1hYy1wYXRjaC56aXAifSwic2hhMjU2IjoiMzdhNTYzN2I1YWRhZWJhMDgzNzRkNDc5ZWZmMjQwMTM3NTAzN2ExZDM0NWI2ZTQ4MmZmODk5NjU0NDg3ZTk1MiIsInNpemUiOjI4MTAzNTI5NCwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NpbW9uU2NobmVaemVyL3Zvcmxlc2VyLWRvd25sb2FkL3JlbGVhc2VzL2Rvd25sb2FkL3YzLjMuMi9Wb3JsZXNlci1tYWMuZG1nIn0sIlZvcmxlc2VyLXdpbmRvd3Mtc2V0dXAuZXhlIjp7InBhdGNoIjp7ImZyb20iOlsiMy4xLjAiLCIzLjIuMCIsIjMuMi4xIiwiMy4zLjAiLCIzLjMuMSJdLCJzaGEyNTYiOiI4NzNjZTNhNmM3NjQ4OGE2NjJmNmVhMWVjNDkwNTRhNzNjZTA2YmVkZDljN2UzMDlkZjU1NGMwZTczNTljNzliIiwic2l6ZSI6MzEwNzcyMjMsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TaW1vblNjaG5lWnplci92b3JsZXNlci1kb3dubG9hZC9yZWxlYXNlcy9kb3dubG9hZC92My4zLjIvVm9ybGVzZXItd2luZG93cy1wYXRjaC56aXAifSwic2hhMjU2IjoiYTUyZGI2MTNlNTU2OWUxZmEyNTFlZjMxZWQ3ZTI4YjQ5MDg5NDhlY2RiZmZiMmU3MmU2MjdkOWI1ZTRkZTc4ZiIsInNpemUiOjI2OTg4NTI4MCwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NpbW9uU2NobmVaemVyL3Zvcmxlc2VyLWRvd25sb2FkL3JlbGVhc2VzL2Rvd25sb2FkL3YzLjMuMi9Wb3JsZXNlci13aW5kb3dzLXNldHVwLmV4ZSJ9fSwibm90ZXMiOiJZb3VyIG93biB2b2ljZSBub3cgaW5zdGFsbHMgb24gV2luZG93cyBhZ2Fpbi5cblxuLSAqKk93biB2b2ljZSBvbiBXaW5kb3dzOioqIHNldHRpbmcgdXAgeW91ciBvd24gdm9pY2Ugc3RvcHBlZCB3aXRoIFwiVGhlIHZvaWNlIG1vZGVsIGNvdWxkIG5vdCBiZSBsb2FkZWRcIiBvbiBldmVyeVxuICBhdHRlbXB0LiBJdCBub3cgaW5zdGFsbHMgYW5kIHJlYWRzIGFzIGV4cGVjdGVkIFx1MjAxMyBmaWxlcyB0aGF0IHdlcmUgYWxyZWFkeSBkb3dubG9hZGVkIGFyZSByZXVzZWQuIiwidmVyc2lvbiI6IjMuMy4yIn0=",
-  "sig": "gm2fVWVt6oSuOl60/PWOM+ZGA0CF1UQkZa5IUYE73PV5P11zHLo9uf8tyIQR2ssKBrRs7N0jDfyBXnyC/PLlAA=="
+  "signed": "eyJhc3NldHMiOnsiVm9ybGVzZXItbWFjLmRtZyI6eyJwYXRjaCI6eyJmcm9tIjpbIjMuMi4wIiwiMy4yLjEiLCIzLjMuMCIsIjMuMy4xIiwiMy4zLjIiXSwic2hhMjU2IjoiMGQ3MTU1MjI0OWQxN2QxYTI1NmM1ZTg5YWJlMDMxZjU0ZDgwY2IxYmFiOWNhYWU4MjkxMWVmMjc2MzgyNDI0NCIsInNpemUiOjExMjU1NTgxNiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NpbW9uU2NobmVaemVyL3Zvcmxlc2VyLWRvd25sb2FkL3JlbGVhc2VzL2Rvd25sb2FkL3YzLjMuNS9Wb3JsZXNlci1tYWMtcGF0Y2guemlwIn0sInNoYTI1NiI6IjQwNDUzOGI0ODNmODcyNmNjMTE0OWFmNDkyMzQzYTM1MzFjZGY1NTY0NzMxNzczNjIwNTdlNGI2ODFhYzlmMDgiLCJzaXplIjoyODExMTM2MTYsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TaW1vblNjaG5lWnplci92b3JsZXNlci1kb3dubG9hZC9yZWxlYXNlcy9kb3dubG9hZC92My4zLjUvVm9ybGVzZXItbWFjLmRtZyJ9LCJWb3JsZXNlci13aW5kb3dzLXNldHVwLmV4ZSI6eyJwYXRjaCI6eyJmcm9tIjpbIjMuMy4yIl0sInNoYTI1NiI6ImEzOWZlODI0YmU5YmRhZTVhMTlkYjJhYmY3ZTc5NTIzZDE0YzM4ZTBmYWUyYjk4OTRjNmFmMzdkOTc3YmE1ZWMiLCJzaXplIjoxNTYzMDc5MSwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NpbW9uU2NobmVaemVyL3Zvcmxlc2VyLWRvd25sb2FkL3JlbGVhc2VzL2Rvd25sb2FkL3YzLjMuNS9Wb3JsZXNlci13aW5kb3dzLXBhdGNoLnppcCJ9LCJzaGEyNTYiOiIyZjhlMDgwYjg0MTY3NGU4MzllZGZjODc2YmYwOTk2Y2YyZTYxNjQ4ZTcxMzhjNzkwMWQ5YWM2YTQ3MzNiNTY2Iiwic2l6ZSI6MjY5OTAyNDYyLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2ltb25TY2huZVp6ZXIvdm9ybGVzZXItZG93bmxvYWQvcmVsZWFzZXMvZG93bmxvYWQvdjMuMy41L1Zvcmxlc2VyLXdpbmRvd3Mtc2V0dXAuZXhlIn19LCJub3RlcyI6IlJlYWRpbmcgc2VsZWN0ZWQgdGV4dCB3b3JrcyBpbiBtb3JlIGFwcHMgXHUyMDEzIGFuZCBtYWNPUyBub3cga2VlcHMgdGhlIHBlcm1pc3Npb24gYWZ0ZXIgdXBkYXRlcy5cblxuLSAqKlNlbGVjdGVkIHRleHQ6KiogVm9ybGVzZXIgbm93IGFsc28gZmluZHMgdGhlIHNlbGVjdGlvbiBpbiBhcHBzIGxpa2UgdGhlIENoYXRHUFQgYXBwLCBhbmQgd2l0aCBzaG9ydGN1dHMgdGhhdCB1c2UgXHUyMWU3LlxuICBCZWZvcmUsIGl0IHNvbWV0aW1lcyBzYWlkIFwiTm8gc2VsZWN0ZWQgdGV4dCBmb3VuZFwiIGFuZCBvZmZlcmVkIHRoZSBjbGlwYm9hcmQgaW5zdGVhZC5cbi0gKipTaG9ydGN1dCBhbHdheXMgd29ya3M6KiogdGhlIHNob3J0Y3V0IG5vdyByZWFjaGVzIFZvcmxlc2VyIGluIGV2ZXJ5IGFwcCwgYWxzbyBvbiBuZXdlciBtYWNPUyB2ZXJzaW9ucyB3aGVyZSBpdFxuICBzb21ldGltZXMgZGlkIG5vdGhpbmcgYXQgYWxsLlxuLSAqKkNvcHksIHRoZW4gc2hvcnRjdXQ6KiogY29waWVkIHNvbWV0aGluZyBpbiB0aGUgbGFzdCAzMCBzZWNvbmRzIGFuZCBub3RoaW5nIGlzIHNlbGVjdGVkPyBUaGUgc2hvcnRjdXQgcmVhZHMgaXRcbiAgcmlnaHQgYXdheSBcdTIwMTMgdGhpcyBhbHNvIHdvcmtzIHdpdGhvdSIsInZlcnNpb24iOiIzLjMuNSJ9",
+  "sig": "T6/qEEs4WsltPuNuwVxg+mSokro63qGIsQSbBdf9DgTDCxYXM2VzMs8Vp+UBqV/y5k0RhvIFuMqgef+cXZmODQ=="
 }
